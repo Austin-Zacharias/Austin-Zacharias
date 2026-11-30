@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:6333ff,100:2dd4bf&height=180&section=header&text=Austin%20K%20Zacharias&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%E2%80%A2%20Systems%20Tinkerer%20%E2%80%A2%20Designer%20%26%20Creator&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:6333ff,100:2dd4bf&height=180&section=header&text=Austin%20K%20Zacharias&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%E2%80%A2%20Systems%20Tinkerer%20%E2%80%A2%20Designer%20and%20Creator&descAlignY=60&descSize=16" width="100%" />
 
 <!-- Quick Socials -->
 <p>
