@@ -67,6 +67,8 @@ Currently into:
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/Android_Custom_ROMs-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android" />
   <img src="https://img.shields.io/badge/OS_Ricing_%26_WMs-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Ricing" />
+  <img src="https://img.shields.io/badge/EndeavourOS-7F7FFF?style=for-the-badge&logo=endeavouros&logoColor=white" alt="EndeavourOS" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
 **Version Control & Tools**
@@ -74,6 +76,7 @@ Currently into:
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
+
 ---
 
 ### 🎨 Design, UI/UX & Media Toolkit
@@ -93,11 +96,15 @@ Currently into:
 
 ---
 
-### 📊 GitHub Activity
+### 🚀 Featured Projects
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Austin-Zacharias&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Austin's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Austin-Zacharias&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <a href="https://github.com/Austin-Zacharias/keyboard-studio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Austin-Zacharias&repo=keyboard-studio&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="keyboard-studio" />
+  </a>
+  <a href="https://github.com/Austin-Zacharias/Agri-App">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Austin-Zacharias&repo=Agri-App&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Agri-App" />
+  </a>
 </div>
 
 ---
@@ -107,3 +114,5 @@ Currently into:
 - **Email:** [austinzac.official@gmail.com](mailto:austinzac.official@gmail.com)
 - **LinkedIn:** [linkedin.com/in/austin-k-zacharias](https://in.linkedin.com/in/austin-k-zacharias)
 - **Always happy to chat about:** Full-stack projects, Linux/WM setups, Arduino builds, UI/UX & poster design, or obscure tech rabbit holes.
+---
+  <img src="https://komarev.com/ghpvc/?username=Austin-Zacharias&style=for-the-badge&color=6333ff" alt="Profile Views" />
